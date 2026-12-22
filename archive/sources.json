@@ -1,0 +1,13 @@
+{
+  "retrieved": "2026-12-23",
+  "userAgent": "datahub-commons-refresh/1.0 (+https://github.com/datasets; hello@datahub.io)",
+  "files": [
+    {
+      "name": "breakupData.json",
+      "url": "https://www.weather.gov/source/aprfc/breakupData.json",
+      "bytes": 1127297,
+      "sha256": "b4488207b5ecf603b7ed2a06ec1478c1bdf6b478a2c2eedbcd011a70a7a251d8",
+      "lastModified": "Mon, 29 Jun 2026 16:50:09 GMT"
+    }
+  ]
+}

@@ -1,0 +1,690 @@
+{
+  "name": "alaska-river-ice-breakup",
+  "title": "Alaska River Ice Break-up Dates",
+  "description": "The day the ice broke up each spring on Alaska's rivers, at more than 280 sites, some with dates from the 1880s. At Nenana, home of a famous betting contest, it now goes six days earlier on average than a century ago.",
+  "keywords": [
+    "alaska river ice",
+    "ice breakup dates",
+    "nenana ice classic",
+    "tanana river breakup",
+    "yukon river breakup",
+    "kuskokwim river",
+    "river ice",
+    "climate change indicator"
+  ],
+  "licenses": [
+    {
+      "name": "US-PD",
+      "title": "US Public Domain",
+      "path": "https://www.weather.gov/disclaimer"
+    }
+  ],
+  "sources": [
+    {
+      "title": "National Weather Service, Alaska-Pacific River Forecast Center, Break Up Database",
+      "path": "https://www.weather.gov/aprfc/breakupDB"
+    }
+  ],
+  "upkeep": {
+    "mode": "living",
+    "refresh": "annual",
+    "workflow": ".github/workflows/update.yml",
+    "maxLagDays": 550,
+    "gate": {
+      "minRows": 9,
+      "key": "site_id",
+      "maxKeyLoss": 0,
+      "resources": {
+        "data/change-by-site.csv": {
+          "minRows": 9,
+          "key": "site_id"
+        },
+        "data/nenana.csv": {
+          "minRows": 110,
+          "key": "year",
+          "maxKeyLoss": 0,
+          "dateField": "year"
+        },
+        "data/breakup-dates.csv": {
+          "minRows": 4600,
+          "key": [
+            "site_id",
+            "year"
+          ],
+          "dateField": "year"
+        },
+        "data/sites.csv": {
+          "minRows": 280,
+          "key": "site_id",
+          "dateField": "last_year"
+        }
+      }
+    }
+  },
+  "status": "monitored",
+  "resources": [
+    {
+      "path": "data/nenana.csv",
+      "name": "nenana",
+      "title": "Tanana River at Nenana, one row per year since 1917",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "breakup_date",
+            "type": "date",
+            "description": "Date the ice broke up."
+          },
+          {
+            "name": "day_of_year",
+            "type": "integer",
+            "description": "Day of the year, counted in a 365-day year, so 1 May is always 121."
+          },
+          {
+            "name": "average_day_30_years",
+            "type": "number",
+            "description": "Average day over the 30 years ending in this one. Blank before 1946."
+          },
+          {
+            "name": "average_date_30_years",
+            "type": "string",
+            "description": "The same average as a date, to the nearest day."
+          }
+        ],
+        "primaryKey": "year"
+      }
+    },
+    {
+      "path": "data/change-by-site.csv",
+      "name": "change-by-site",
+      "title": "Average break-up date a century ago and now, for sites with long records",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "site_id",
+            "type": "integer",
+            "description": "The Weather Service's number for the site.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "site",
+            "type": "string",
+            "description": "River and place, as the Weather Service names it."
+          },
+          {
+            "name": "river",
+            "type": "string",
+            "description": "River, creek or channel."
+          },
+          {
+            "name": "place",
+            "type": "string",
+            "description": "Town, village or landmark."
+          },
+          {
+            "name": "years_1917_1946",
+            "type": "integer",
+            "description": "Years with a date between 1917 and 1946 (at least 20)."
+          },
+          {
+            "name": "average_day_1917_1946",
+            "type": "number",
+            "description": "Average break-up day in 1917–1946, counted in a 365-day year, so 1 May is always 121."
+          },
+          {
+            "name": "average_date_1917_1946",
+            "type": "string",
+            "description": "The same average as a date, to the nearest day."
+          },
+          {
+            "name": "recent_period",
+            "type": "string",
+            "description": "The latest 30 years."
+          },
+          {
+            "name": "years_recent",
+            "type": "integer",
+            "description": "Years with a date in the latest 30 years (at least 20)."
+          },
+          {
+            "name": "average_day_recent",
+            "type": "number",
+            "description": "Average break-up day in the latest 30 years, counted in a 365-day year, so 1 May is always 121."
+          },
+          {
+            "name": "average_date_recent",
+            "type": "string",
+            "description": "The same average as a date, to the nearest day."
+          },
+          {
+            "name": "days_earlier",
+            "type": "number",
+            "description": "How many days earlier the ice now breaks up on average."
+          }
+        ],
+        "primaryKey": "site_id"
+      }
+    },
+    {
+      "path": "data/breakup-dates.csv",
+      "name": "breakup-dates",
+      "title": "Break-up dates, one row per river site and year",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "site_id",
+            "type": "integer",
+            "description": "The Weather Service's number for the site.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "site",
+            "type": "string",
+            "description": "River and place, as the Weather Service names it."
+          },
+          {
+            "name": "river",
+            "type": "string",
+            "description": "River, creek or channel."
+          },
+          {
+            "name": "place",
+            "type": "string",
+            "description": "Town, village or landmark."
+          },
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "breakup_date",
+            "type": "date",
+            "description": "Date the ice broke up."
+          },
+          {
+            "name": "day_of_year",
+            "type": "integer",
+            "description": "Day of the year, counted in a 365-day year, so 1 May is always 121."
+          }
+        ],
+        "primaryKey": [
+          "site_id",
+          "year"
+        ]
+      }
+    },
+    {
+      "path": "data/sites.csv",
+      "name": "sites",
+      "title": "River sites, one row each",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "site_id",
+            "type": "integer",
+            "description": "The Weather Service's number for the site.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "site",
+            "type": "string",
+            "description": "River and place, as the Weather Service names it."
+          },
+          {
+            "name": "river",
+            "type": "string",
+            "description": "River, creek or channel."
+          },
+          {
+            "name": "place",
+            "type": "string",
+            "description": "Town, village or landmark."
+          },
+          {
+            "name": "years",
+            "type": "integer",
+            "description": "Number of years with a date."
+          },
+          {
+            "name": "first_year",
+            "type": "integer",
+            "description": "First year with a date."
+          },
+          {
+            "name": "last_year",
+            "type": "integer",
+            "description": "Latest year with a date."
+          },
+          {
+            "name": "average_day",
+            "type": "number",
+            "description": "Average break-up day over all years, counted in a 365-day year, so 1 May is always 121."
+          },
+          {
+            "name": "average_date",
+            "type": "string",
+            "description": "The same average as a date, to the nearest day."
+          },
+          {
+            "name": "earliest_breakup",
+            "type": "date",
+            "description": "The date that came earliest in the season."
+          },
+          {
+            "name": "latest_breakup",
+            "type": "date",
+            "description": "The date that came latest in the season."
+          }
+        ],
+        "primaryKey": "site_id"
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "nenana-breakup",
+      "title": "The river ice at Nenana, Alaska, now breaks up six days earlier than a century ago",
+      "description": "Each dot is the day the ice on the Tanana River broke up; the line is the average of the past 30 years. That was 6 May in 1917–1946 and 30 April in 1997–2026. The blue dots are the nine years when the ice went before 25 April: one was in 1940 and the other eight have come since 1990.",
+      "resources": [
+        "nenana"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 400,
+        "transform": [
+          {
+            "calculate": "isDate(datum.year) ? utcyear(datum.year) : toNumber(datum.year)",
+            "as": "yr"
+          },
+          {
+            "calculate": "toNumber(datum.day_of_year)",
+            "as": "d"
+          },
+          {
+            "calculate": "timeFormat(datetime(2001, 0, toNumber(datum.day_of_year)), '%-d %B')",
+            "as": "when"
+          }
+        ],
+        "encoding": {
+          "x": {
+            "field": "yr",
+            "type": "quantitative",
+            "title": null,
+            "axis": {
+              "format": "d",
+              "tickCount": 10,
+              "grid": false
+            },
+            "scale": {
+              "nice": false,
+              "domainMin": 1915,
+              "padding": 10
+            }
+          },
+          "y": {
+            "type": "quantitative",
+            "title": "Day the river ice broke up",
+            "scale": {
+              "domain": [
+                100,
+                144
+              ],
+              "nice": false,
+              "zero": false
+            },
+            "axis": {
+              "values": [
+                100,
+                110,
+                120,
+                130,
+                140
+              ],
+              "labelExpr": "timeFormat(datetime(2001, 0, datum.value), '%-d %b')"
+            }
+          }
+        },
+        "layer": [
+          {
+            "mark": {
+              "type": "point",
+              "filled": true,
+              "size": 45,
+              "opacity": 0.9
+            },
+            "encoding": {
+              "y": {
+                "field": "d",
+                "type": "quantitative"
+              },
+              "color": {
+                "condition": {
+                  "test": "datum.d < 115",
+                  "value": "#2563eb"
+                },
+                "value": "#b6bcc6"
+              },
+              "tooltip": [
+                {
+                  "field": "yr",
+                  "title": "Year",
+                  "format": "d"
+                },
+                {
+                  "field": "when",
+                  "title": "Ice broke up"
+                },
+                {
+                  "field": "average_date_30_years",
+                  "title": "30-year average"
+                }
+              ]
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.average_day_30_years != null && datum.average_day_30_years !== ''"
+              },
+              {
+                "calculate": "toNumber(datum.average_day_30_years)",
+                "as": "m"
+              }
+            ],
+            "mark": {
+              "type": "line",
+              "color": "#111827",
+              "strokeWidth": 2.5
+            },
+            "encoding": {
+              "y": {
+                "field": "m",
+                "type": "quantitative"
+              }
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.yr === 1940 || datum.yr === 2019 || datum.yr === 2013 || datum.yr === 1964"
+              },
+              {
+                "calculate": "datum.yr + ': ' + datum.when",
+                "as": "lab"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "right",
+              "dx": -8,
+              "fontSize": 12,
+              "color": "#111827"
+            },
+            "encoding": {
+              "y": {
+                "field": "d",
+                "type": "quantitative"
+              },
+              "text": {
+                "field": "lab"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "change-by-site",
+      "title": "At nine river sites with long records, the ice now breaks up three to seven days earlier",
+      "description": "Average date the ice broke up in 1917–1946 (grey dots) and in 1997–2026 (black dots), at every site with a date for at least 20 years of each period. Eight are in Alaska; Dawson is just over the border in Canada. The Chena's dates at Fairbanks jump about more than the others, so treat its seven days with care.",
+      "resources": [
+        "change-by-site"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 340,
+        "transform": [
+          {
+            "calculate": "toNumber(datum.average_day_1917_1946)",
+            "as": "a"
+          },
+          {
+            "calculate": "toNumber(datum.average_day_recent)",
+            "as": "b"
+          },
+          {
+            "calculate": "format(toNumber(datum.days_earlier), '.0f') + ' days earlier'",
+            "as": "lab"
+          }
+        ],
+        "encoding": {
+          "y": {
+            "field": "site",
+            "type": "nominal",
+            "title": null,
+            "sort": {
+              "field": "days_earlier",
+              "op": "max",
+              "order": "descending"
+            },
+            "axis": {
+              "ticks": false,
+              "domain": false,
+              "labelLimit": 260,
+              "labelFontSize": 12
+            }
+          }
+        },
+        "layer": [
+          {
+            "mark": {
+              "type": "rule",
+              "color": "#b6bcc6",
+              "strokeWidth": 3
+            },
+            "encoding": {
+              "x": {
+                "field": "b",
+                "type": "quantitative",
+                "scale": {
+                  "domain": [
+                    114,
+                    142
+                  ],
+                  "nice": false,
+                  "zero": false
+                },
+                "axis": {
+                  "values": [
+                    115,
+                    120,
+                    125,
+                    130,
+                    135
+                  ],
+                  "labelExpr": "timeFormat(datetime(2001, 0, datum.value), '%-d %b')",
+                  "title": "Average date the ice broke up"
+                }
+              },
+              "x2": {
+                "field": "a"
+              }
+            }
+          },
+          {
+            "mark": {
+              "type": "point",
+              "filled": true,
+              "size": 130,
+              "color": "#8b929d",
+              "opacity": 1
+            },
+            "encoding": {
+              "x": {
+                "field": "a",
+                "type": "quantitative",
+                "scale": {
+                  "domain": [
+                    114,
+                    142
+                  ],
+                  "nice": false,
+                  "zero": false
+                },
+                "axis": {
+                  "values": [
+                    115,
+                    120,
+                    125,
+                    130,
+                    135
+                  ],
+                  "labelExpr": "timeFormat(datetime(2001, 0, datum.value), '%-d %b')",
+                  "title": "Average date the ice broke up"
+                }
+              },
+              "tooltip": [
+                {
+                  "field": "site",
+                  "title": "Site"
+                },
+                {
+                  "field": "average_date_1917_1946",
+                  "title": "Average, 1917–1946"
+                },
+                {
+                  "field": "average_date_recent",
+                  "title": "Average, recent 30 years"
+                },
+                {
+                  "field": "days_earlier",
+                  "title": "Days earlier"
+                }
+              ]
+            }
+          },
+          {
+            "mark": {
+              "type": "point",
+              "filled": true,
+              "size": 130,
+              "color": "#111827",
+              "opacity": 1
+            },
+            "encoding": {
+              "x": {
+                "field": "b",
+                "type": "quantitative",
+                "scale": {
+                  "domain": [
+                    114,
+                    142
+                  ],
+                  "nice": false,
+                  "zero": false
+                },
+                "axis": {
+                  "values": [
+                    115,
+                    120,
+                    125,
+                    130,
+                    135
+                  ],
+                  "labelExpr": "timeFormat(datetime(2001, 0, datum.value), '%-d %b')",
+                  "title": "Average date the ice broke up"
+                }
+              },
+              "tooltip": [
+                {
+                  "field": "site",
+                  "title": "Site"
+                },
+                {
+                  "field": "average_date_1917_1946",
+                  "title": "Average, 1917–1946"
+                },
+                {
+                  "field": "average_date_recent",
+                  "title": "Average, recent 30 years"
+                },
+                {
+                  "field": "days_earlier",
+                  "title": "Days earlier"
+                }
+              ]
+            }
+          },
+          {
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 12,
+              "fontSize": 12,
+              "color": "#111827"
+            },
+            "encoding": {
+              "x": {
+                "field": "a",
+                "type": "quantitative",
+                "scale": {
+                  "domain": [
+                    114,
+                    142
+                  ],
+                  "nice": false,
+                  "zero": false
+                },
+                "axis": {
+                  "values": [
+                    115,
+                    120,
+                    125,
+                    130,
+                    135
+                  ],
+                  "labelExpr": "timeFormat(datetime(2001, 0, datum.value), '%-d %b')",
+                  "title": "Average date the ice broke up"
+                }
+              },
+              "text": {
+                "field": "lab"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

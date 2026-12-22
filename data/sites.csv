@@ -1,0 +1,285 @@
+site_id,site,river,place,years,first_year,last_year,average_day,average_date,earliest_breakup,latest_breakup
+396,Alakanuk Slough at Alakanuk,Alakanuk Slough,Alakanuk,1,1959,1959,143.0,23 May,1959-05-23,1959-05-23
+397,Alatna River at Allakaket,Alatna River,Allakaket,27,1917,1981,136.2,16 May,1953-05-01,1959-05-27
+114,Anchor River at Anchor Point,Anchor River,Anchor Point,20,1954,2022,104.0,14 April,1981-02-28,1985-05-02
+398,Andreafsky River at St. Marys,Andreafsky River,St. Marys,5,1954,1960,133.4,13 May,1956-05-08,1960-05-21
+233,Aniak River at Aniak,Aniak River,Aniak,19,1937,1974,129.5,9 May,1974-04-21,1952-05-25
+238,Big River nr McGrath,Big River,McGrath,2,1979,1982,125.5,6 May,1979-04-30,1982-05-11
+401,Birch Creek at Steese Hwy Bridge,Birch Creek,Steese Hwy Bridge,1,1983,1983,121.0,1 May,1983-05-01,1983-05-01
+402,Black River at Chalkyitsik,Black River,Chalkyitsik,3,1979,2018,128.7,9 May,1979-05-03,2011-05-14
+14,Buckland River at Buckland,Buckland River,Buckland,37,1983,2026,137.1,17 May,2014-05-04,2001-06-04
+213,Cabin Creek at Smeaton Bay,Cabin Creek,Smeaton Bay,1,1950,1950,60.0,1 March,1950-03-01,1950-03-01
+337,Cantwell River at Summit,Cantwell River,Summit,8,1960,1971,114.8,25 April,1965-03-25,1960-05-16
+336,Cantwell River nr Cantwell,Cantwell River,Cantwell,9,1964,1975,117.3,27 April,1965-03-25,1974-05-21
+122,Caribou Creek at Sheep Mountain,Caribou Creek,Sheep Mountain,4,1949,1954,121.2,1 May,1953-04-20,1950-05-07
+123,Caribou Creek at Skwentna,Caribou Creek,Skwentna,1,1950,1950,127.0,7 May,1950-05-07,1950-05-07
+404,Chandalar River at Chandalar,Chandalar River,Chandalar,1,1959,1959,139.0,19 May,1959-05-19,1959-05-19
+405,Chandalar River at Venetie,Chandalar River,Venetie,5,1943,1955,133.2,13 May,1943-05-06,1945-05-21
+339,Chatanika River at Chatanika,Chatanika River,Chatanika,4,1955,1963,123.0,3 May,1956-04-25,1961-05-12
+341,Chatanika River at Elliott Hwy Bridge,Chatanika River,Elliott Hwy Bridge,15,1961,2020,117.1,27 April,2007-04-17,1961-05-12
+342,Chatanika River at Steese Highway,Chatanika River,Steese Highway,13,1998,2012,119.5,30 April,2004-04-18,2001-05-14
+345,Chena River at College,Chena River,College,4,1962,1968,98.0,8 April,1965-03-15,1964-05-01
+346,Chena River at Fairbanks,Chena River,Fairbanks,102,1903,2026,118.6,29 April,1993-03-31,1964-05-20
+347,Chena River at Fairbanks (Pikes),Chena River,Fairbanks (Pikes),2,2003,2004,114.5,24 April,2004-04-22,2003-04-27
+348,Chena River at University Exp. Station,Chena River,University Exp. Station,2,1953,1954,97.0,7 April,1954-04-01,1953-04-13
+127,Chester Creek at Gambell Anchorage,Chester Creek,Gambell Anchorage,1,1986,1986,108.0,18 April,1986-04-18,1986-04-18
+214,Chilkat River at Klukwan,Chilkat River,Klukwan,1,1941,1941,50.0,19 February,1941-02-19,1941-02-19
+349,Chisana River at Northway,Chisana River,Northway,50,1950,2022,111.4,21 April,1966-03-06,2013-05-08
+79,Chistochina River at Chistochina,Chistochina River,Chistochina,3,2006,2010,117.7,28 April,2010-04-16,2006-05-12
+80,Chistochina River nr Mankomen Lake,Chistochina River,Mankomen Lake,1,1982,1982,121.0,1 May,1982-05-01,1982-05-01
+81,Chitina River nr Chitina,Chitina River,Chitina,1,1982,1982,126.0,6 May,1982-05-06,1982-05-06
+406,Coal Creek at Coal Creek,Coal Creek,Coal Creek,4,1942,1950,130.8,11 May,1950-05-08,1948-05-14
+17,Colville River at Colville Village,Colville River,Colville Village,22,1996,2019,151.5,1 June,1996-05-13,2000-06-12
+18,Colville River at Umiat,Colville River,Umiat,33,1949,2026,144.7,25 May,1995-05-10,2025-06-13
+19,Contact Creek at Anaktuvuk Pass,Contact Creek,Anaktuvuk Pass,3,1954,1957,139.0,19 May,1956-05-16,1954-05-24
+84,Copper River at Copper Center,Copper River,Copper Center,14,1939,2021,118.1,28 April,1953-04-12,1955-05-09
+85,Copper River at Gakona,Copper River,Gakona,8,1972,2025,121.6,2 May,2016-04-21,1972-05-12
+83,Copper River nr Chitina,Copper River,Chitina,22,1939,2001,117.7,28 April,2000-03-27,1945-05-15
+86,Copper River nr Gulkana,Copper River,Gulkana,7,1998,2025,119.7,30 April,2016-04-20,2002-05-08
+350,Crooked Creek at Central,Crooked Creek,Central,12,1998,2011,117.8,28 April,2010-04-17,2001-05-13
+244,Crooked Creek at Crooked Creek,Crooked Creek,Crooked Creek,7,1956,2020,118.4,28 April,1960-04-07,1999-05-15
+351,Delta River at Big Delta,Delta River,Big Delta,4,1956,1997,85.2,26 March,1996-03-15,1977-04-10
+352,Delta River at Trim's Camp,Delta River,Trim's Camp,3,1957,1964,113.3,23 April,1962-04-07,1957-05-02
+132,Deshka River at Big Susitna,Deshka River,Big Susitna,6,1990,2018,120.3,30 April,2018-04-26,1991-05-05
+134,Eagle River at Eagle River,Eagle River,Eagle River,1,1991,1991,105.0,15 April,1991-04-15,1991-04-15
+247,Eek River at Eek,Eek River,Eek,7,1943,1958,131.7,12 May,1958-05-04,1952-05-26
+248,Egegik River at Egegik,Egegik River,Egegik,16,1939,1960,106.2,16 April,1941-03-16,1960-05-20
+136,Eight Mile Creek nr Skwentna,Eight Mile Creek,Skwentna,1,1960,1960,132.0,12 May,1960-05-12,1960-05-12
+138,Eklutna River at Eklutna Project,Eklutna River,Eklutna Project,1,1950,1950,139.0,19 May,1950-05-19,1950-05-19
+20,Fish River at White Mountain,Fish River,White Mountain,30,1922,1995,140.6,21 May,1940-05-05,1922-06-09
+409,Fortymile River at,Fortymile River,,2,2021,2026,119.5,30 April,2021-04-28,2026-05-01
+410,Fortymile River at Mosquito Fork,Fortymile River,Mosquito Fork,2,2011,2023,126.5,6 May,2011-05-03,2023-05-10
+411,Fortymile River at Taylor Hwy Bridge,Fortymile River,Taylor Hwy Bridge,8,1986,2025,119.6,30 April,2020-04-21,1986-05-07
+506,Fortymile River at Walker Fork,Fortymile River,Walker Fork,1,2026,2026,122.0,2 May,2026-05-02,2026-05-02
+407,Fortymile River nr Boundary,Fortymile River,Boundary,5,1949,1957,129.8,10 May,1951-05-01,1952-05-18
+89,Gakona River at Gakona,Gakona River,Gakona,43,1941,2024,122.1,2 May,2003-03-20,2013-05-24
+91,Gakona River at Gulkana,Gakona River,Gulkana,7,1950,2022,115.4,25 April,1952-03-03,1959-05-14
+142,Glacier Creek at Girdwood,Glacier Creek,Girdwood,1,1956,1956,100.0,10 April,1956-04-10,1956-04-10
+143,Glacier Creek nr Seward,Glacier Creek,Seward,2,2001,2004,117.0,27 April,2001-04-26,2004-04-28
+253,Goodnews River at Goodnews Bay,Goodnews River,Goodnews Bay,11,1929,1960,130.5,10 May,1957-04-29,1952-05-25
+412,Grouse Creek nr Circle Hot Springs,Grouse Creek,Circle Hot Springs,3,1949,1952,128.3,8 May,1952-05-03,1949-05-19
+94,Gulkana River at Sourdough,Gulkana River,Sourdough,3,2008,2024,122.7,3 May,2021-04-30,2008-05-05
+93,Gulkana River nr Gakona,Gulkana River,Gakona,46,1949,2026,121.6,2 May,2003-03-29,2013-05-23
+216,Harris Creek at Hollis,Harris Creek,Hollis,1,1956,1956,38.0,7 February,1956-02-07,1956-02-07
+355,Healy River at Healy,Healy River,Healy,1,1981,1981,130.0,10 May,1981-05-10,1981-05-10
+356,Healy River at Usibelli,Healy River,Usibelli,1,1981,1981,100.0,10 April,1981-04-10,1981-04-10
+415,Iditarod River at Flat,Iditarod River,Flat,14,1938,1960,122.8,3 May,1939-04-15,1952-05-20
+218,Indian Creek at Hollis,Indian Creek,Hollis,2,1956,1957,56.0,25 February,1956-02-07,1957-03-15
+417,Indian River nr Utopia,Indian River,Utopia,1,1957,1957,121.0,1 May,1957-05-01,1957-05-01
+25,Inmachuk River at Deering,Inmachuk River,Deering,4,1941,1948,143.0,23 May,1943-05-11,1948-06-11
+418,Innoko River at Holikachuk,Innoko River,Holikachuk,17,1943,1960,135.9,16 May,1957-05-07,1952-05-30
+420,Innoko River at Shageluk,Innoko River,Shageluk,3,2022,2024,127.7,8 May,2024-05-01,2023-05-17
+419,Innoko River nr Ophir,Innoko River,Ophir,7,1939,1955,124.0,4 May,1939-04-19,1944-05-15
+357,Jarvis Creek at Big Delta,Jarvis Creek,Big Delta,1,1967,1967,132.0,12 May,1967-05-12,1967-05-12
+259,Johnson River at Nunapitchuk,Johnson River,Nunapitchuk,9,1943,1959,137.8,18 May,1957-05-06,1955-05-25
+261,Kanektok River at Quinhagak,Kanektok River,Quinhagak,9,1930,1956,121.2,1 May,1945-04-10,1946-05-17
+146,Kasilof River at Cohoe,Kasilof River,Cohoe,5,1954,1958,94.0,4 April,1957-03-29,1954-04-12
+423,Keggatmiut Riv (Kun) at Scammon Bay,Keggatmiut River (Kun),Scammon Bay,2,1954,1956,142.0,22 May,1954-05-18,1956-05-26
+150,Kenai River at Kenai,Kenai River,Kenai,11,1938,1979,93.3,3 April,1952-03-18,1951-04-14
+151,Kenai River at Kenai Keys,Kenai River,Kenai Keys,1,2024,2024,46.0,15 February,2024-02-15,2024-02-15
+152,Kenai River at Soldotna,Kenai River,Soldotna,11,1954,1996,97.3,7 April,1988-03-18,1956-05-01
+153,Kenai River at Sterling,Kenai River,Sterling,8,1951,1960,95.6,6 April,1957-03-16,1959-04-30
+95,Kennicott River at McCarthy,Kennicott River,McCarthy,16,1997,2013,122.1,2 May,2012-04-23,2013-05-14
+262,King Salmon Creek at King Salmon,King Salmon Creek,King Salmon,2,2003,2004,104.0,14 April,2003-04-08,2004-04-20
+28,Kivalina River at Kivalina,Kivalina River,Kivalina,8,1946,1955,142.4,22 May,1955-05-16,1947-05-29
+29,Kiwalik River at Candle,Kiwalik River,Candle,12,1923,1959,129.8,10 May,1952-03-25,1927-05-27
+425,Klondike River at Dawson,Klondike River,Dawson,5,1983,2026,122.4,2 May,1983-04-27,1986-05-08
+96,Klutina River at Copper Center,Klutina River,Copper Center,6,1955,1960,124.2,4 May,1955-04-16,1959-05-15
+97,Klutina River at Gulkana,Klutina River,Gulkana,1,1959,1959,131.0,11 May,1959-05-11,1959-05-11
+155,Knik River nr Eklutna Project,Knik River,Eklutna Project,3,1955,2018,113.7,24 April,2018-04-15,1955-04-30
+31,Kobuk River at Ambler,Kobuk River,Ambler,44,1972,2026,137.6,18 May,2016-05-03,1992-06-02
+32,Kobuk River at Kiana,Kobuk River,Kiana,28,1939,2024,137.6,18 May,1988-05-06,1989-05-31
+33,Kobuk River at Kobuk,Kobuk River,Kobuk,60,1939,2026,135.9,16 May,1953-04-30,2013-05-30
+34,Kobuk River at Noorvik,Kobuk River,Noorvik,28,1916,1993,146.8,27 May,1954-05-15,1922-06-11
+35,Kobuk River at Shungnak,Kobuk River,Shungnak,48,1942,2026,137.7,18 May,2016-05-04,1992-05-31
+36,Kokolik River at Point Lay,Kokolik River,Point Lay,5,1949,1957,139.6,20 May,1956-05-07,1949-05-31
+39,Koyuk River at Koyuk,Koyuk River,Koyuk,11,1940,1960,142.5,22 May,1940-05-10,1955-05-29
+426,Koyukuk River at Allakaket,Koyukuk River,Allakaket,61,1940,2025,131.1,11 May,1940-04-26,2013-05-27
+427,Koyukuk River at Bettles,Koyukuk River,Bettles,74,1917,2026,130.7,11 May,1940-04-25,1918-05-27
+428,Koyukuk River at Hughes,Koyukuk River,Hughes,63,1941,2026,131.1,11 May,2016-04-30,2013-05-27
+429,Koyukuk River at Huslia,Koyukuk River,Huslia,24,1954,2026,132.7,13 May,2010-05-05,1992-05-28
+430,Koyukuk River at Koyukuk,Koyukuk River,Koyukuk,3,1947,2022,134.7,15 May,2022-05-11,1948-05-19
+431,Koyukuk River at Wiseman,Koyukuk River,Wiseman,32,1937,2012,131.0,11 May,1940-04-26,1959-05-26
+157,Kroto Creek at Oilwell Road,Kroto Creek,Oilwell Road,12,2006,2017,123.4,3 May,2016-04-24,2013-05-19
+40,Kuk River at Wainwright,Kuk River,Wainwright,11,1949,1960,191.7,11 July,1959-06-30,1951-07-27
+41,Kukpouruk River nr Point Lay,Kukpouruk River,Point Lay,3,1954,1956,131.0,11 May,1956-05-04,1955-05-17
+42,Kukpuk River at Point Lay,Kukpuk River,Point Lay,4,1942,1958,159.0,8 June,1955-06-02,1942-06-20
+43,Kuparuk River at Kuparuk,Kuparuk River,Kuparuk,5,1984,2016,149.2,29 May,2016-05-22,1986-06-07
+268,Kuskokwim River at Akiachak,Kuskokwim River,Akiachak,12,1986,2026,132.5,12 May,2004-05-02,1986-05-23
+269,Kuskokwim River at Akiak,Kuskokwim River,Akiak,61,1913,2026,130.0,10 May,2016-04-21,2013-05-27
+270,Kuskokwim River at Aniak,Kuskokwim River,Aniak,51,1957,2026,126.9,7 May,2016-04-19,2013-05-26
+271,Kuskokwim River at Bethel,Kuskokwim River,Bethel,99,1924,2026,131.8,12 May,2019-04-12,1964-06-03
+272,Kuskokwim River at Chuathbaluk,Kuskokwim River,Chuathbaluk,16,1986,2026,124.4,4 May,2016-04-17,1992-05-21
+273,Kuskokwim River at Crooked Creek,Kuskokwim River,Crooked Creek,60,1938,2026,125.3,5 May,1960-04-13,1952-05-23
+274,Kuskokwim River at Kalskag,Kuskokwim River,Kalskag,52,1938,2026,128.3,8 May,2016-04-20,1952-05-27
+275,Kuskokwim River at Kwethluk,Kuskokwim River,Kwethluk,14,2004,2026,125.9,6 May,2019-04-07,2013-05-29
+276,Kuskokwim River at McGrath,Kuskokwim River,McGrath,91,1921,2026,127.4,7 May,1927-04-23,1937-05-28
+277,Kuskokwim River at Medfra,Kuskokwim River,Medfra,6,1940,1959,125.0,5 May,1940-04-24,1945-05-17
+279,Kuskokwim River at Napaimute,Kuskokwim River,Napaimute,29,1939,2026,124.1,4 May,1951-04-03,1949-05-19
+278,Kuskokwim River at Napakiak,Kuskokwim River,Napakiak,35,1943,2026,129.9,10 May,2019-04-14,2013-05-30
+280,Kuskokwim River at Napaskiak,Kuskokwim River,Napaskiak,7,2005,2026,129.1,9 May,2015-05-03,2023-05-20
+281,Kuskokwim River at Nikolai,Kuskokwim River,Nikolai,44,1976,2026,113.1,23 April,2019-03-31,2013-05-09
+282,Kuskokwim River at Oscarville,Kuskokwim River,Oscarville,1,2005,2005,129.0,9 May,2005-05-09,2005-05-09
+284,Kuskokwim River at Red Devil,Kuskokwim River,Red Devil,41,1983,2026,124.6,5 May,2016-04-19,2013-05-21
+285,Kuskokwim River at Sleetmute,Kuskokwim River,Sleetmute,59,1931,2026,125.5,6 May,2016-04-18,1951-05-22
+286,Kuskokwim River at Stony River,Kuskokwim River,Stony River,52,1938,2026,125.1,5 May,2016-04-23,2013-05-20
+288,Kuskokwim River at Tuluksak,Kuskokwim River,Tuluksak,37,1954,2026,128.6,9 May,2016-04-21,2013-05-25
+289,Kuskokwim River at Tuntatuliak,Kuskokwim River,Tuntatuliak,1,1986,1986,143.0,23 May,1986-05-23,1986-05-23
+287,Kuskokwim River nr Tatalina,Kuskokwim River,Tatalina,1,1957,1957,125.0,5 May,1957-05-05,1957-05-05
+291,Kvichak River at Iguigig,Kvichak River,Iguigig,3,2003,2005,98.3,8 April,2005-03-16,2004-04-22
+292,Kvichak River at Levelock,Kvichak River,Levelock,4,1955,1958,128.8,9 May,1958-05-01,1956-05-25
+433,Kwemluk Pass at Sheldon Point,Kwemluk Pass,Sheldon Point,3,1954,1956,149.3,29 May,1956-05-24,1954-06-02
+293,Kwethluk River at Kwethluk,Kwethluk River,Kwethluk,5,1943,2020,127.8,8 May,2020-04-30,1945-05-15
+294,Kwigillingok River at Kwigillingok,Kwigillingok River,Kwigillingok,7,1943,1959,139.6,20 May,1957-05-12,1943-06-02
+434,Kwiguk Pass at Emmonak,Kwiguk Pass,Emmonak,4,1979,1993,138.0,18 May,1979-05-13,1984-05-25
+435,Kwiguk River at Kwiguk,Kwiguk River,Kwiguk,2,1954,1956,138.5,18 May,1954-05-17,1956-05-20
+44,Kwiniuk River at Moses Point,Kwiniuk River,Moses Point,8,1948,1960,143.8,24 May,1951-05-02,1949-06-11
+98,Little Nelchina River at Nelchina,Little Nelchina River,Nelchina,6,2006,2013,127.7,8 May,2012-05-01,2013-05-24
+162,Little Susitna River at Houston,Little Susitna River,Houston,7,1985,2004,112.6,23 April,1998-04-01,1987-05-15
+163,Little Susitna River nr Palmer,Little Susitna River,Palmer,20,1981,2016,113.5,23 April,2016-04-01,1981-05-24
+437,Lower Portage Creek nr Circle Hot Springs,Lower Portage Creek,Circle Hot Springs,2,1949,1950,128.0,8 May,1950-05-02,1949-05-14
+167,Maclaren River at Denali Hwy,Maclaren River,Denali Hwy,2,2006,2011,140.5,20 May,2011-05-20,2006-05-21
+168,Matanuska River at Glacier Park Resort,Matanuska River,Glacier Park Resort,8,1986,2012,119.8,30 April,1992-04-25,1995-05-07
+169,Matanuska River at Palmer,Matanuska River,Palmer,12,1948,2020,104.9,15 April,1973-03-22,1959-05-11
+170,Matanuska River at Sheep Mountain,Matanuska River,Sheep Mountain,2,1948,1949,121.5,2 May,1948-05-01,1949-05-02
+171,Matanuska River at Sutton,Matanuska River,Sutton,1,1986,1986,120.0,30 April,1986-04-30,1986-04-30
+219,Maybeso Creek at Hollis,Maybeso Creek,Hollis,1,1956,1956,38.0,7 February,1956-02-07,1956-02-07
+48,Meade River at Atkasuk,Meade River,Atkasuk,3,1988,2025,159.7,9 June,2021-05-30,2025-06-14
+297,Mekoryuk River at Nunivak,Mekoryuk River,Nunivak,7,1946,1960,138.7,19 May,1950-04-18,1960-06-12
+439,Melozitna River nr Ruby,Melozitna River,Ruby,1,1982,1982,134.0,14 May,1982-05-14,1982-05-14
+172,Montana Creek at Parks Highway,Montana Creek,Parks Highway,11,1985,2008,101.9,12 April,2005-03-14,2002-05-05
+222,Montana Creek nr Auke Bay,Montana Creek,Auke Bay,1,1996,1996,95.0,5 April,1996-04-05,1996-04-05
+174,Moose Creek at Oilwell Road,Moose Creek,Oilwell Road,17,2006,2025,105.3,15 April,2020-03-21,2014-05-14
+175,Moose River at Sterling,Moose River,Sterling,10,1951,2024,116.7,27 April,2024-04-17,1955-05-06
+440,Mosquito nr Chicken,Mosquito Fork,Chicken,1,1953,1953,115.0,25 April,1953-04-25,1953-04-25
+363,Nabesna River nr Northway,Nabesna River,Northway,22,1951,2020,107.1,17 April,1966-03-06,2008-05-05
+299,Naknek River at King Salmon,Naknek River,King Salmon,8,1949,1986,102.4,12 April,1960-02-28,1959-05-12
+364,Nenana River at Healy,Nenana River,Healy,4,1965,2003,110.8,21 April,1965-03-15,1981-05-09
+365,Nenana River at McKinley Park,Nenana River,McKinley Park,20,1954,1979,104.8,15 April,1971-03-01,1974-05-31
+366,Nenana River at Rex Bridge,Nenana River,Rex Bridge,2,1980,1981,121.0,1 May,1980-04-25,1981-05-07
+303,Newhalen River at Iliamna,Newhalen River,Iliamna,6,1939,1960,114.8,25 April,1939-03-21,1950-05-22
+304,Newhalen River at near,Newhalen River,near,1,2002,2002,133.0,13 May,2002-05-13,2002-05-13
+305,Newhalen River nr Nondalton,Newhalen River,Nondalton,1,2002,2002,113.0,23 April,2002-04-23,2002-04-23
+442,Ninglikfak River at Chevak,Ninglikfak River,Chevak,4,1956,1960,147.8,28 May,1957-05-12,1960-06-07
+177,Ninilchik River at Ninilchik,Ninilchik River,Ninilchik,5,1955,2009,110.8,21 April,2004-03-30,1955-05-06
+49,Noatak River at Fish Hatchery,Noatak River,Fish Hatchery,7,1986,1995,143.9,24 May,1995-05-07,1989-06-03
+50,Noatak River at Noatak,Noatak River,Noatak,36,1918,2025,138.5,18 May,2016-05-05,2001-06-03
+443,Nulato River at Nulato,Nulato River,Nulato,2,1999,2000,140.5,20 May,1999-05-17,2000-05-24
+309,Nushagak River at Dillingham,Nushagak River,Dillingham,21,1920,1959,129.0,9 May,1926-04-05,1949-05-25
+310,Nushagak River at Ekwok,Nushagak River,Ekwok,14,1943,2022,118.9,29 April,2019-04-01,1955-05-13
+312,Nushagak River at New Stuyahok,Nushagak River,New Stuyahok,2,2020,2022,113.5,24 April,2020-04-22,2022-04-25
+444,OBrien Creek at Fortymile,OBrien Creek,Fortymile,2,2002,2006,121.5,2 May,2002-04-28,2006-05-05
+445,Otter Creek at Flat,Otter Creek,Flat,4,1956,1981,130.5,10 May,1956-04-30,1959-05-20
+368,Phelan Creek at Trimms Camp,Phelan Creek,Trimms Camp,3,1970,1972,124.3,4 May,1970-05-01,1972-05-08
+446,Polte Slough at Marshall,Polte Slough,Marshall,4,1943,1960,133.5,14 May,1954-05-10,1960-05-21
+447,Porcupine River nr Fort Yukon,Porcupine River,Fort Yukon,2,1979,1985,133.5,14 May,1979-05-09,1985-05-18
+518,Porcupine at Old Crow,Porcupine River,Old Crow,25,1990,2025,133.0,13 May,2010-05-02,2013-05-25
+448,Portage Creek nr Circle Hot Springs,Portage Creek,Circle Hot Springs,4,1951,1957,128.5,8 May,1951-05-04,1952-05-16
+316,Quinhagak River at Quinhagak,Quinhagak River,Quinhagak,7,1950,1959,119.3,29 April,1958-04-13,1951-05-16
+179,Resurrection Creek at Hope,Resurrection Creek,Hope,1,1954,1954,110.0,20 April,1954-04-20,1954-04-20
+180,Resurrection River at Seward,Resurrection River,Seward,1,1987,1987,91.0,1 April,1987-04-01,1987-04-01
+317,Russel Creek nr Cold Bay,Russel Creek,Cold Bay,1,1958,1958,51.0,20 February,1958-02-20,1958-02-20
+60,Sagavanirktok River at Deadhorse,Sagavanirktok River,Deadhorse,7,1983,2025,147.3,27 May,2016-05-13,2025-06-15
+61,Sagavanirktok River at Prudhoe,Sagavanirktok River,Prudhoe,20,1970,2021,148.9,29 May,1995-05-04,1971-06-08
+370,Salcha River at Gravel Bar,Salcha River,Gravel Bar,1,1986,1986,128.0,8 May,1986-05-08,1986-05-08
+372,Salcha River at Richardson Highway Bridge,Salcha River,Richardson Highway Bridge,4,1985,2026,118.8,29 April,2016-04-15,1985-05-13
+224,Salmon River at Gustavus,Salmon River,Gustavus,1,1951,1951,45.0,14 February,1951-02-14,1951-02-14
+63,Savoonga Creek at Savoonga,Savoonga Creek,Savoonga,1,1960,1960,148.0,28 May,1960-05-28,1960-05-28
+65,Selawik River at Selawik,Selawik River,Selawik,22,1927,2025,146.3,26 May,1940-05-13,1945-06-07
+66,Serpentine River at Shishmaref,Serpentine River,Shishmaref,1,1960,1960,135.0,15 May,1960-05-15,1960-05-15
+450,Shageluk Slough at Shageluk,Shageluk Slough,Shageluk,1,1943,1943,133.0,13 May,1943-05-13,1943-05-13
+67,Shaktoolik River at Shaktoolik,Shaktoolik River,Shaktoolik,5,1954,1959,137.0,17 May,1956-05-02,1955-06-15
+102,Sheep Creek at Thompson Pass,Sheep Creek,Thompson Pass,1,1956,1956,118.0,28 April,1956-04-28,1956-04-28
+319,Sheep Creek nr Farewell,Sheep Creek,Farewell,3,1948,1950,122.7,3 May,1950-04-27,1949-05-14
+226,Skagway River at Skagway,Skagway River,Skagway,3,1998,2010,56.3,25 February,2010-02-13,1999-03-21
+181,Skwentna River at Puntilla,Skwentna River,Puntilla,3,1944,1946,144.0,24 May,1945-05-16,1946-06-09
+182,Skwentna River at Skwentna,Skwentna River,Skwentna,43,1940,2026,121.2,1 May,2019-04-12,1955-05-17
+103,Slana River nr Slana,Slana River,Slana,5,1954,1960,121.4,1 May,1960-04-07,1955-05-15
+69,Snake River at Nome,Snake River,Nome,19,1949,2010,135.6,16 May,1950-05-05,1989-05-31
+183,Snow River nr Seward,Snow River,Seward,4,1986,1992,108.5,18 April,1989-03-15,1992-05-03
+70,Squirrel River nr Kiana,Squirrel River,Kiana,5,1956,1982,133.6,14 May,1979-05-08,1959-05-19
+227,Stikine River at Wrangall,Stikine River,Wrangall,3,1955,1957,108.3,18 April,1955-04-08,1956-04-25
+321,Stony River at Stony River Lodge,Stony River,Stony River Lodge,1,1997,1997,97.0,7 April,1997-04-07,1997-04-07
+185,Susitna River at Alexander Creek,Susitna River,Alexander Creek,8,1995,2005,116.2,26 April,2005-04-17,2002-05-09
+186,Susitna River at Curry,Susitna River,Curry,10,1938,1957,131.4,11 May,1940-04-28,1955-05-19
+187,Susitna River at Gold Creek,Susitna River,Gold Creek,13,1977,2026,122.2,2 May,2025-04-25,1986-05-10
+188,Susitna River at Montana Creek,Susitna River,Montana Creek,2,1986,1987,114.0,24 April,1987-04-14,1986-05-04
+189,Susitna River at Sunshine,Susitna River,Sunshine,41,1973,2026,122.1,2 May,2016-04-16,1975-05-20
+190,Susitna River at Susitna Landing,Susitna River,Susitna Landing,1,1985,1985,142.0,22 May,1985-05-22,1985-05-22
+191,Susitna River at Susitna Station,Susitna River,Susitna Station,2,1983,1989,121.0,1 May,1989-04-29,1983-05-03
+192,Susitna River at Talkeetna,Susitna River,Talkeetna,15,1919,1960,125.1,5 May,1950-04-05,1952-05-25
+193,Susitna River at Yentna River,Susitna River,Yentna River,1,1988,1988,125.0,5 May,1988-05-05,1988-05-05
+228,Taiya River nr Skagway,Taiya River,Skagway,1,1999,1999,78.0,19 March,1999-03-19,1999-03-19
+323,Takotna River at Takotna,Takotna River,Takotna,11,1917,1981,129.5,9 May,1956-05-04,1939-05-17
+322,Takotna River nr McGrath,Takotna River,McGrath,3,1977,1982,130.3,10 May,1979-05-02,1977-05-16
+324,Takotna River nr Tatalina,Takotna River,Tatalina,1,1959,1959,134.0,14 May,1959-05-14,1959-05-14
+229,Taku River at Taku Pass,Taku River,Taku Pass,7,1937,1951,101.9,12 April,1951-03-30,1940-04-30
+194,Talkeetna River at Talkeetna,Talkeetna River,Talkeetna,16,1938,2026,115.8,26 April,1952-03-25,1948-05-15
+376,Tanana River at Big Delta,Tanana River,Big Delta,8,1956,1997,90.5,31 March,1996-03-15,1977-04-14
+377,Tanana River at Cathedral Bluffs,Tanana River,Cathedral Bluffs,2,1972,2003,113.5,24 April,1972-04-19,2003-04-28
+378,Tanana River at Fairbanks D-S of Chena R,Tanana River,Fairbanks D-S of Chena R,23,1986,2026,119.5,30 April,2019-04-15,2013-05-16
+382,Tanana River at Nenana,Tanana River,Nenana,110,1917,2026,123.7,4 May,2019-04-14,2013-05-20
+383,Tanana River at Northway,Tanana River,Northway,6,2014,2026,114.8,25 April,2025-04-22,2026-05-02
+497,Tanana River at Salcha,Tanana River,Salcha,5,2014,2025,116.8,27 April,2024-04-24,2023-04-30
+384,Tanana River at Tanacross,Tanana River,Tanacross,15,1949,2022,113.0,23 April,2000-03-21,1972-05-09
+385,Tanana River at Tanana,Tanana River,Tanana,9,1963,1974,129.2,9 May,1969-04-30,1964-05-20
+386,Tanana River at Tolovana,Tanana River,Tolovana,2,1954,1956,123.0,3 May,1956-04-24,1954-05-12
+388,Tanana River at West End Chena Ridge,Tanana River,West End Chena Ridge,1,1998,1998,110.0,20 April,1998-04-20,1998-04-20
+379,Tanana River nr Manley Hot Springs,Tanana River,Manley Hot Springs,40,1950,2025,123.6,4 May,1962-04-15,1964-05-26
+381,Tanana River nr Minto,Tanana River,Minto,15,1954,1969,119.6,30 April,1958-04-21,1964-05-11
+106,Tazlina River nr Gulkana,Tazlina River,Gulkana,5,1948,1953,122.8,3 May,1952-04-28,1948-05-13
+390,Tetlin River at Tetlin,Tetlin River,Tetlin,5,1959,1982,81.8,23 March,1961-03-01,1981-04-15
+391,Tok River nr Tok Junction,Tok River,Tok Junction,1,1960,1960,121.0,1 May,1960-05-01,1960-05-01
+393,Tolovana River at Tolovana,Tolovana River,Tolovana,1,1956,1956,115.0,25 April,1956-04-25,1956-04-25
+392,Tolovana River nr Livengood,Tolovana River,Livengood,6,1964,1970,115.3,25 April,1968-04-11,1964-05-20
+109,Tonsina River at Tonsina,Tonsina River,Tonsina,17,1979,2013,110.6,21 April,1994-03-29,2013-05-12
+198,Trail River nr Lawing,Trail River,Lawing,1,1988,1988,81.0,22 March,1988-03-22,1988-03-22
+329,Tuluksak River at Tuluksak,Tuluksak River,Tuluksak,4,1954,2024,124.8,5 May,2024-04-29,1955-05-15
+328,Tuluksak River nr Nyac,Tuluksak River,Nyac,6,1943,1957,117.5,28 April,1943-04-12,1945-05-07
+74,Unalakleet River at Unalakleet,Unalakleet River,Unalakleet,11,1938,1959,136.1,16 May,1940-04-28,1952-05-30
+230,Unuk River at Unuk River,Unuk River,Unuk River,2,1953,1954,48.0,17 February,1954-02-06,1953-02-28
+452,Utopia Creek nr Utopia,Utopia Creek,Utopia,3,1956,1960,130.3,10 May,1957-05-01,1960-05-20
+77,Wales River at Wales,Wales River,Wales,2,1956,1960,143.5,24 May,1956-05-19,1960-05-28
+455,Wild River nr Bettles,Wild River,Bettles,1,1979,1979,124.0,4 May,1979-05-04,1979-05-04
+202,Willow Creek at Willow,Willow Creek,Willow,9,1985,1999,101.7,12 April,1992-03-10,1997-04-25
+457,Wiseman Creek at Wiseman,Wiseman Creek,Wiseman,12,1999,2012,133.2,13 May,2009-05-01,2006-05-22
+333,Wood River at Aleknagik,Wood River,Aleknagik,7,1943,1957,126.0,6 May,1947-04-24,1949-05-15
+459,Woodchopper Creek at Coal Creek,Woodchopper Creek,Coal Creek,2,1949,1950,130.5,10 May,1949-05-10,1950-05-11
+78,Wulik River nr Kivalina,Wulik River,Kivalina,2,1954,1956,127.0,7 May,1956-05-05,1954-05-09
+205,Yentna River at Big Bend,Yentna River,Big Bend,8,1991,2026,122.2,2 May,2025-04-23,1992-05-08
+206,Yentna River at Fish Creek,Yentna River,Fish Creek,24,1980,2017,122.6,3 May,1998-04-24,1985-05-18
+207,Yentna River at Lake Creek,Yentna River,Lake Creek,35,1986,2026,121.1,1 May,2016-04-14,2013-05-14
+208,Yentna River at Skwentna,Yentna River,Skwentna,1,1960,1960,118.0,28 April,1960-04-28,1960-04-28
+209,Yentna River at Susitna,Yentna River,Susitna,4,1991,1996,121.8,2 May,1996-04-26,1991-05-07
+461,Yukon River at Alakanuk,Yukon River,Alakanuk,42,1956,2026,141.6,22 May,2016-05-03,2001-06-04
+462,Yukon River at Anvik,Yukon River,Anvik,60,1883,2026,136.0,16 May,1953-05-03,2013-05-30
+463,Yukon River at Beaver,Yukon River,Beaver,46,1941,2026,132.0,12 May,2016-05-02,1952-05-23
+464,Yukon River at Carmacs,Yukon River,Carmacs,1,1983,1983,116.0,26 April,1983-04-26,1983-04-26
+465,Yukon River at Circle,Yukon River,Circle,75,1898,2026,131.1,11 May,2016-04-29,1992-05-24
+466,Yukon River at Coal Creek,Yukon River,Coal Creek,9,1939,1954,132.1,12 May,1943-05-07,1945-05-18
+467,Yukon River at Dalton Hwy Bridge,Yukon River,Dalton Hwy Bridge,11,1983,2020,132.4,12 May,1991-05-06,1985-05-21
+468,Yukon River at Dawson,Yukon River,Dawson,131,1896,2026,127.8,8 May,2019-04-23,1964-05-28
+469,Yukon River at Eagle,Yukon River,Eagle,113,1898,2026,127.3,7 May,1990-04-25,2002-05-18
+472,Yukon River at Fort Yukon,Yukon River,Fort Yukon,98,1901,2026,132.3,12 May,2016-05-01,1992-05-23
+474,Yukon River at Fortuna Ledge,Yukon River,Fortuna Ledge,14,1938,1958,134.6,15 May,1940-04-25,1952-05-30
+475,Yukon River at Galena,Yukon River,Galena,71,1943,2026,133.0,13 May,2016-05-02,2013-05-26
+476,Yukon River at Grayling,Yukon River,Grayling,19,1983,2026,133.5,14 May,1995-05-07,1986-05-23
+477,Yukon River at Hamilton,Yukon River,Hamilton,22,1938,1960,141.1,21 May,1940-05-06,1952-06-05
+478,Yukon River at Holy Cross,Yukon River,Holy Cross,110,1889,2026,135.9,16 May,1940-04-25,2013-05-29
+479,Yukon River at Hughes,Yukon River,Hughes,1,2006,2006,133.0,13 May,2006-05-13,2006-05-13
+480,Yukon River at Kaltag,Yukon River,Kaltag,68,1942,2026,134.7,15 May,2016-05-01,1964-06-02
+481,Yukon River at Kokrines,Yukon River,Kokrines,12,1907,1956,131.5,12 May,1940-04-28,1955-05-18
+482,Yukon River at Koyukuk,Yukon River,Koyukuk,31,1940,2026,132.9,13 May,1940-04-30,2001-05-29
+484,Yukon River at Marshall,Yukon River,Marshall,50,1938,2026,134.3,14 May,2016-04-25,1985-05-30
+485,Yukon River at Mountain Village,Yukon River,Mountain Village,57,1938,2026,137.6,18 May,2016-04-28,1952-06-06
+486,Yukon River at Nulato,Yukon River,Nulato,60,1908,2026,134.7,15 May,1940-05-02,2013-05-30
+487,Yukon River at Paimiut,Yukon River,Paimiut,2,1943,1956,132.5,12 May,1943-05-10,1956-05-15
+488,Yukon River at Pilot Station,Yukon River,Pilot Station,38,1924,2026,135.6,16 May,2016-04-29,1985-06-03
+489,Yukon River at Pitkas Point,Yukon River,Pitkas Point,9,1983,2006,137.8,18 May,1994-05-12,1986-05-26
+490,Yukon River at Rampart,Yukon River,Rampart,70,1901,2026,134.3,14 May,1930-05-01,1952-05-25
+491,Yukon River at Ruby,Yukon River,Ruby,65,1911,2026,132.1,12 May,1940-04-30,2013-05-25
+492,Yukon River at Russian Mission,Yukon River,Russian Mission,50,1929,2026,134.1,14 May,2016-04-25,2013-05-28
+519,Yukon River at Saint Marys,Yukon River,Saint Marys,1,2026,2026,143.0,23 May,2026-05-23,2026-05-23
+493,Yukon River at Stevens Village,Yukon River,Stevens Village,46,1942,2026,132.9,13 May,2016-05-03,1952-05-24
+494,Yukon River at Tanana,Yukon River,Tanana,99,1883,2026,132.1,12 May,2016-04-29,1935-05-25
+471,Yukon River nr Emmonak,Yukon River,Emmonak,42,1979,2026,140.3,20 May,2016-05-03,2001-06-04
