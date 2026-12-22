@@ -29,10 +29,11 @@ One row per site: how many years it has, its average date, and its earliest and 
 
 ## Caveats
 
-- **"Break-up" usually means the first time the ice moves.** The river can stay full of ice for days afterwards. The Weather Service [says](https://www.weather.gov/aprfc/breakupRecon) contests such as Nenana's stop when a tripod on the ice moves, "even though ice sheets still remain in front of the town".
+- **"Break-up" isn't the day the river is clear.** At Nenana it is when a tripod standing on the ice moves far enough to stop a clock. The Weather Service [says](https://www.weather.gov/aprfc/breakupRecon) contests like this can end "even though ice sheets still remain in front of the town". Elsewhere, break-up is often recorded a day or more after the ice first moves.
+- **Four Nenana dates differ from the contest's own.** The [Nenana Ice Classic](https://www.nenanaakiceclassic.com/brochures) gives 13 May for 1927, 23 April for 1993, 5 May for 1996 and 2 May for 2006. The Weather Service has 12 May, 24 April, 6 May and 7 May, and we keep its dates. The six-day change comes out the same either way.
 - **Many observers, one column.** The dates come from local people, newspapers and, lately, satellite pictures. For some places and years they may mean something slightly different.
 - **Most sites have gaps.** More than half have fewer than ten years of dates. For a trend, use the nine long records.
-- **Fairbanks is the shakiest of the nine.** The Chena River's dates there jumped around in the 1950s to 1990s, sometimes falling in early April.
+- **Fairbanks is the shakiest of the nine.** The Chena River's dates there jumped around in the 1950s to 1990s, sometimes falling in early April. The ice now goes seven days earlier than in 1917–1946, but about six days later than in 1951–1980.
 - **The dates don't say why.** Air temperature, snow, ice thickness and water flow all play a part.
 - **Rivers only.** We left out the lakes and stretches of sea in the source. We also left out 12 dates that can't be right: eight filed under the wrong year and four in December or January.
 

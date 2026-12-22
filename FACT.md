@@ -21,3 +21,5 @@ Dawson 1896 2026 131 years
 ```
 
 Contest began in 1917: https://nsidc.org/data/nsidc-0064. What observers record as break-up: https://www.weather.gov/aprfc/breakupRecon. Newspapers and satellite pictures as sources: the remarks field in archive/breakupData.json. Difference in Nenana's two 30-year averages: 5.8 days, about 3.5 standard errors.
+
+Checked 23 December 2026 against the contest's 2027 brochure (https://www.nenanaakiceclassic.com/brochures): 1927, 1993, 1996 and 2006 differ. With the contest dates the change is 6.0 days, not 5.8. Fairbanks averages: 1917-1946 123.7, 1951-1980 110.4, 1997-2026 116.7.
