@@ -1,4 +1,4 @@
-Every spring since 1917, people in Alaska have bet on the minute the ice will break up on the Tanana River at Nenana. It now goes about six days earlier than it did a century ago: around 30 April on average, against 6 May. This dataset gives the break-up date for more than 280 places on Alaska's rivers, with full records for Nenana since 1917 and for Dawson, just over the border in Canada, since 1896.
+Every spring since 1917, people in Alaska have bet on the minute the ice will break up on the Tanana River at Nenana. It now goes about six days earlier than it did a century ago: around 30 April on average, against 6 May. This dataset gives the break-up date for about 280 places on Alaska's rivers and a few in Canada, with full records for Nenana since 1917 and for Dawson, just over the border in Canada, since 1896.
 
 Updated annually, in June, July and September, after the ice has gone (see Upkeep).
 
