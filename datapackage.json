@@ -436,7 +436,7 @@
           {
             "transform": [
               {
-                "filter": "datum.yr === 1940 || datum.yr === 2019 || datum.yr === 2013 || datum.yr === 1964"
+                "filter": "datum.yr === 2019 || datum.yr === 2013 || datum.yr === 1964"
               },
               {
                 "calculate": "datum.yr + ': ' + datum.when",
@@ -447,6 +447,33 @@
               "type": "text",
               "align": "right",
               "dx": -8,
+              "fontSize": 12,
+              "color": "#111827"
+            },
+            "encoding": {
+              "y": {
+                "field": "d",
+                "type": "quantitative"
+              },
+              "text": {
+                "field": "lab"
+              }
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.yr === 1940"
+              },
+              {
+                "calculate": "datum.yr + ': ' + datum.when",
+                "as": "lab"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 8,
               "fontSize": 12,
               "color": "#111827"
             },
